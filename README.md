@@ -47,10 +47,10 @@ Churn costs the company recurring revenue. Which customers are most likely to le
 
 | Step | File | What it does |
 |---|---|---|
-| 1. Clean | `notebooks/01_data_cleaning.ipynb` | Fixes `TotalCharges` (11 blanks, all new customers with tenure 0), adds `TenureGroup`, `ChargeGroup`, `ChurnStatus` |
-| 2. Explore | `notebooks/02_eda_pandas_numpy.ipynb` | EDA with pandas and numpy only: segment churn, lift, Cramér's V, risk score, retention pool |
-| 3. Query | `sql/customer_churn_analysis.sql` | 15+ business questions in MySQL: CTEs, window functions, segment and risk analysis |
-| 4. Visualise | `powerbi/` | 4-page interactive dashboard, DAX measures and Power Query code |
+| 1. Clean | `notebooks/Customer_churn_data_cleaning.ipynb` | Fixes `TotalCharges` (11 blanks, all new customers with tenure 0), adds `TenureGroup`, `ChargeGroup`, `ChurnStatus` |
+| 2. Explore | `notebooks/Customer_churn_EDA.ipynb` | EDA with pandas and numpy only: segment churn, lift, Cramér's V, risk score, retention pool |
+| 3. Query | `sql/Customer_churn_analysis_SQL.sql` | 15+ business questions in MySQL: CTEs, window functions, segment and risk analysis |
+| 4. Visualise | `powerbi/Customer_churn_analysis.pbix` | 4-page interactive dashboard, DAX measures and Power Query code |
 
 ## Dashboard pages
 

@@ -80,7 +80,7 @@ customer-churn-analysis/
 1. `pip install -r requirements.txt`
 2. Run the notebooks in `notebooks/` in order (paths are relative to that folder).
 3. SQL: create the database and table with the script in `sql/`, then load `data/processed/cleaned_customer_churn.csv`.
-4. Power BI: open `powerbi/customer_churn_dashboard.pbix`, or rebuild it using `powerbi/BUILD_GUIDE.md`.
+4. Power BI: open `powerbi/customer_churn_dashboard.pbix`.
 
 ## Limitations
 - The data is a single snapshot, so there are no churn dates and no trend analysis.

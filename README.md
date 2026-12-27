@@ -87,5 +87,3 @@ customer-churn-analysis/
 - Findings are correlations, not causes. For example, fiber customers also pay more and lean towards month-to-month contracts.
 - The risk score is rule-based and hasn't been validated on held-out data. A logistic regression or tree model would be the next step.
 
-## Author
-**Your Name** · [LinkedIn](https://www.linkedin.com/) · [Email](mailto:you@example.com)

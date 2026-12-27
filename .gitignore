@@ -1,0 +1,9 @@
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+.vscode/
+# Power BI temp/cache files
+*.pbix.tmp
+.pbi/

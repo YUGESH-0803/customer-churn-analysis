@@ -34,7 +34,7 @@ Churn costs the company recurring revenue. Which customers are most likely to le
 - First-year month-to-month customers churn at 51.4% and account for $68.3K a month (49%) of lost revenue.
 - Gender has almost no effect (26.9% vs 26.2%).
 
-**Retention targets:** a simple 0-5 risk score (month-to-month, first year, electronic check, fiber, no tech support) separates churners well (AUC about 0.82). Customers scoring 4-5 are 23.5% of the base but 55% of churners. **628 active customers** fall in that group, worth **$49.6K a month ($595K a year)**.
+**Retention targets:** a simple 0-5 risk score (month-to-month, first year, electronic check, fiber, no tech support) separates churners well. Customers scoring 4-5 are 23.5% of the base but 55% of churners. **628 active customers** fall in that group, worth **$49.6K a month ($595K a year)**.
 
 ## Recommendations
 1. Offer incentives to move month-to-month customers onto 1-2 year contracts.
